@@ -1,0 +1,3 @@
+(a) all 167960 hypergraphs with 9 triples on 6 points are 2-colourable; the Fano plane is not
+(b) 132 hypergraphs with one edge less than the benchmark coloured; controls rejected
+check_few_vertices: OK

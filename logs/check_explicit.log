@@ -1,0 +1,5 @@
+lower bound rK, finite part of the proof: 339 pairs
+upper bound rK for 4<=r<=22, 3<=K<=2r: all 456 pairs except 52
+both bounds in exact integers for 23<=r<=139, 3<=K<=2r: 18720 pairs
+controls rejected
+check_explicit: OK

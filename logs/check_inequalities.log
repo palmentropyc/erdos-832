@@ -1,0 +1,2 @@
+average bound < benchmark for 4<=r<=60, 2<=K<300 except [(4, 2), (5, 2)]
+check_inequalities: OK

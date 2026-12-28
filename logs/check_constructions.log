@@ -1,0 +1,11 @@
+r=4 K=2 n=9 edges=30 < 35; exact test: not 2-colourable (0 s)
+r=5 K=2 n=11 edges=117 < 126; exact test: not 2-colourable (0 s)
+r=4 K=3 n=13 edges=203 < 210; exact test: not 3-colourable (0 s)
+r=6 K=2 n=13 edges=420 < 462; exact test: not 2-colourable (0 s)
+r=4 K=4 n=17 edges=678 < 715; not tested directly (0 s)
+r=4 K=5 n=21 edges=1769 < 1820; not tested directly (0 s)
+r=8 K=2 n=17 edges=6052 < 6435; not tested directly (0 s)
+r=5 K=3 n=16 edges=1251 < 1287; not tested directly (0 s)
+r=7 K=2 n=15 edges=1570 < 1716; exact test: not 2-colourable (0 s)
+controls rejected
+check_constructions: OK
