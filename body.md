@@ -22,7 +22,7 @@ rK − ⌊(c+ε)K/r⌋ ≤ n₀(r,K) ≤ rK − ⌊(c−ε)K/r⌋.
 
 ## Known
 
-* Theorem 5 follows from Alon's argument and published Turán bounds for r ≥ 6 (de Caen, Kreher, Wiseman 1988) and for most cases of r = 4, 5; not covered by what we found: (4,K) for 5 ≤ K ≤ 14, (5,4), (5,5). Three Lean proofs treat r = 4 and arbitrarily large k.
+* Theorem 5 for large k is noted by Cherkashin and Petrov (arXiv:1808.01482, p. 1). For all k it follows from Alon's argument and published Turán bounds for r ≥ 6 (de Caen, Kreher, Wiseman 1988) and for most cases of r = 4, 5; not covered by what we found: (4,K) for 5 ≤ K ≤ 14, (5,4), (5,5). Three Lean proofs treat r = 4 and arbitrarily large k.
 * n₀(r,2) ≥ 2r+1: Erdős 1969.
 * The idea behind Theorem 1(a) is in the public review of submission 7ftkv1 (D. Balsa), for n = (r−1)K+2 and one more case.
 
